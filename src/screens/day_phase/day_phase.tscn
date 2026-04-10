@@ -1,0 +1,233 @@
+[gd_scene load_steps=2 format=3 uid="uid://day_phase"]
+
+[ext_resource type="Script" path="res://screens/day_phase/day_phase.gd" id="1_script"]
+
+[node name="DayPhase" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0588, 0.0588, 0.118, 1)
+
+[node name="VLayout" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Header" type="HBoxContainer" parent="VLayout"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 60)
+
+[node name="HeaderBG" type="ColorRect" parent="VLayout/Header"]
+layout_mode = 2
+size_flags_horizontal = 3
+color = Color(0.569, 0.275, 1, 1)
+
+[node name="HeaderContent" type="HBoxContainer" parent="VLayout/Header/HeaderBG"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_right = -16.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="LiveBadge" type="Label" parent="VLayout/Header/HeaderBG/HeaderContent"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 12
+text = "● LIVE"
+
+[node name="Title" type="Label" parent="VLayout/Header/HeaderBG/HeaderContent"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 24
+text = "RIP & SHIP"
+horizontal_alignment = 1
+
+[node name="PackPill" type="Label" parent="VLayout/Header/HeaderBG/HeaderContent"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "📦"
+
+[node name="PackCountLabel" type="Label" parent="VLayout/Header/HeaderBG/HeaderContent"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.9, 0.427, 1)
+theme_override_font_sizes/font_size = 14
+text = "5"
+
+[node name="SleevePill" type="Label" parent="VLayout/Header/HeaderBG/HeaderContent"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "🛡"
+
+[node name="SleeveCountLabel" type="Label" parent="VLayout/Header/HeaderBG/HeaderContent"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.9, 0.427, 1)
+theme_override_font_sizes/font_size = 14
+text = "20"
+
+[node name="ToploaderPill" type="Label" parent="VLayout/Header/HeaderBG/HeaderContent"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 14
+text = "🔒"
+
+[node name="ToploaderCountLabel" type="Label" parent="VLayout/Header/HeaderBG/HeaderContent"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.9, 0.427, 1)
+theme_override_font_sizes/font_size = 14
+text = "5"
+
+[node name="Spacer1" type="Control" parent="VLayout/Header/HeaderBG/HeaderContent"]
+layout_mode = 2
+custom_minimum_size = Vector2(40, 0)
+
+[node name="ClockLabel" type="Label" parent="VLayout/Header/HeaderBG/HeaderContent"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.224, 1, 0.078, 1)
+theme_override_font_sizes/font_size = 20
+text = "12:00 PM"
+
+[node name="Spacer2" type="Control" parent="VLayout/Header/HeaderBG/HeaderContent"]
+layout_mode = 2
+custom_minimum_size = Vector2(40, 0)
+
+[node name="WalletLabel" type="Label" parent="VLayout/Header/HeaderBG/HeaderContent"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.224, 1, 0.078, 1)
+theme_override_font_sizes/font_size = 18
+text = "$50.00"
+
+[node name="GameGrid" type="HBoxContainer" parent="VLayout"]
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 14
+
+[node name="OrderQueueContainer" type="PanelContainer" parent="VLayout/GameGrid"]
+layout_mode = 2
+custom_minimum_size = Vector2(280, 0)
+
+[node name="OrderQueueVBox" type="VBoxContainer" parent="VLayout/GameGrid/OrderQueueContainer"]
+layout_mode = 2
+
+[node name="QueueTitle" type="Label" parent="VLayout/GameGrid/OrderQueueContainer/OrderQueueVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.941, 1, 1)
+theme_override_font_sizes/font_size = 14
+text = "📋 ORDER QUEUE"
+
+[node name="OrderQueuePanel" type="VBoxContainer" parent="VLayout/GameGrid/OrderQueueContainer/OrderQueueVBox"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+theme_override_constants/separation = 8
+
+[node name="WorkspaceContainer" type="PanelContainer" parent="VLayout/GameGrid"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Workspace" type="VBoxContainer" parent="VLayout/GameGrid/WorkspaceContainer"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="WorkspaceEmpty" type="VBoxContainer" parent="VLayout/GameGrid/WorkspaceContainer/Workspace"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+alignment = 1
+
+[node name="EmptyText" type="Label" parent="VLayout/GameGrid/WorkspaceContainer/Workspace/WorkspaceEmpty"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.4, 0.4, 0.4, 1)
+theme_override_font_sizes/font_size = 18
+text = "← Accept an order to start ripping"
+horizontal_alignment = 1
+
+[node name="WorkspaceActive" type="VBoxContainer" parent="VLayout/GameGrid/WorkspaceContainer/Workspace"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_vertical = 3
+visible = false
+
+[node name="CustomerLabel" type="Label" parent="VLayout/GameGrid/WorkspaceContainer/Workspace/WorkspaceActive"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 16
+text = "Customer Name • Order #1234"
+
+[node name="PackValueLabel" type="Label" parent="VLayout/GameGrid/WorkspaceContainer/Workspace/WorkspaceActive"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.224, 1, 0.078, 1)
+theme_override_font_sizes/font_size = 28
+text = "$0.00"
+horizontal_alignment = 1
+
+[node name="PackRow" type="HBoxContainer" parent="VLayout/GameGrid/WorkspaceContainer/Workspace/WorkspaceActive"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 200)
+alignment = 1
+theme_override_constants/separation = 16
+
+[node name="CardTray" type="HBoxContainer" parent="VLayout/GameGrid/WorkspaceContainer/Workspace/WorkspaceActive"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 220)
+alignment = 1
+theme_override_constants/separation = 8
+
+[node name="ShipButton" type="Button" parent="VLayout/GameGrid/WorkspaceContainer/Workspace/WorkspaceActive"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(0, 50)
+theme_override_font_sizes/font_size = 20
+text = "📦 PACK & SHIP 📦"
+
+[node name="ChatContainer" type="PanelContainer" parent="VLayout/GameGrid"]
+layout_mode = 2
+custom_minimum_size = Vector2(280, 0)
+
+[node name="ChatVBox" type="VBoxContainer" parent="VLayout/GameGrid/ChatContainer"]
+layout_mode = 2
+
+[node name="ChatTitle" type="Label" parent="VLayout/GameGrid/ChatContainer/ChatVBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.941, 1, 1)
+theme_override_font_sizes/font_size = 14
+text = "💬 STREAM CHAT"
+
+[node name="ChatScroll" type="ScrollContainer" parent="VLayout/GameGrid/ChatContainer/ChatVBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="ChatMessages" type="VBoxContainer" parent="VLayout/GameGrid/ChatContainer/ChatVBox/ChatScroll"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 4

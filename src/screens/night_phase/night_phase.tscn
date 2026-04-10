@@ -1,0 +1,109 @@
+[gd_scene load_steps=2 format=3 uid="uid://night_phase"]
+
+[ext_resource type="Script" path="res://screens/night_phase/night_phase.gd" id="1_script"]
+
+[node name="NightPhase" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.05, 0.05, 0.1, 1)
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 40.0
+offset_top = 40.0
+offset_right = -40.0
+offset_bottom = -40.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="Title" type="Label" parent="VBox"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.569, 0.275, 1, 1)
+theme_override_font_sizes/font_size = 32
+text = "🌙 NIGHT PHASE"
+horizontal_alignment = 1
+
+[node name="WalletLabel" type="Label" parent="VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(0.224, 1, 0.078, 1)
+theme_override_font_sizes/font_size = 24
+text = "$50.00"
+horizontal_alignment = 1
+
+[node name="PackCountLabel" type="Label" parent="VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.9, 0.427, 1)
+theme_override_font_sizes/font_size = 16
+text = "Packs: 5 | Sleeves: 20 | Toploaders: 5"
+horizontal_alignment = 1
+
+[node name="ShopSection" type="VBoxContainer" parent="VBox"]
+layout_mode = 2
+alignment = 1
+
+[node name="ShopTitle" type="Label" parent="VBox/ShopSection"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.941, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "CARD SHOP"
+
+[node name="BuyPackButton" type="Button" parent="VBox/ShopSection"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(300, 40)
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 16
+text = "Buy Pack ($8)"
+
+[node name="SuppliesTitle" type="Label" parent="VBox/ShopSection"]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0.941, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "SUPPLIES"
+
+[node name="BuySleeveButton" type="Button" parent="VBox/ShopSection"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(300, 40)
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 16
+text = "Buy 5 Sleeves ($0.20)"
+
+[node name="BuyToploaderButton" type="Button" parent="VBox/ShopSection"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(300, 40)
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 16
+text = "Buy Toploader ($0.70)"
+
+[node name="Spacer" type="Control" parent="VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="NextDayButton" type="Button" parent="VBox"]
+unique_name_in_owner = true
+layout_mode = 2
+custom_minimum_size = Vector2(400, 60)
+size_flags_horizontal = 4
+theme_override_font_sizes/font_size = 24
+text = "☀️ START NEXT DAY"
