@@ -1,0 +1,11 @@
+{
+  "id": "fullart_lost_sock",
+  "name": "The Lost Sock",
+  "card_type": "LEGEND",
+  "rarity": "fullart",
+  "atk": 9999,
+  "def": 1,
+  "value": 120,
+  "flavor_text": "Vanished in '07.",
+  "art_path": "res://assets/art/cards/laundry_day_legends/fullart_lost_sock.png"
+}

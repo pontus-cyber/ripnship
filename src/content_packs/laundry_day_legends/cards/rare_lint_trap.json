@@ -1,0 +1,11 @@
+{
+  "id": "rare_lint_trap",
+  "name": "Lint Trap Guardian",
+  "card_type": "UNIT",
+  "rarity": "rare",
+  "atk": 600,
+  "def": 1100,
+  "value": 12,
+  "flavor_text": "Sealed within him are seven generations of secrets.",
+  "art_path": "res://assets/art/cards/laundry_day_legends/rare_lint_trap.png"
+}

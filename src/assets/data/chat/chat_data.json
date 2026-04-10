@@ -1,0 +1,181 @@
+{
+  "viewers": [
+    {"name": "pog_champ_42", "color": "#ff6b9d"},
+    {"name": "lurker_steve", "color": "#4ecdc4"},
+    {"name": "sleevedaddy", "color": "#ffe66d"},
+    {"name": "kappapride", "color": "#a78bfa"},
+    {"name": "mod_lauren", "color": "#39ff14"},
+    {"name": "first_time_chatter", "color": "#ff8c42"},
+    {"name": "whaleman88", "color": "#00f0ff"},
+    {"name": "deck_doctor", "color": "#ff2e93"},
+    {"name": "sniper_owl", "color": "#c4a8ff"},
+    {"name": "no_lifer_69", "color": "#ffae00"},
+    {"name": "just_chatting", "color": "#88aacc"},
+    {"name": "broke_collector", "color": "#aaccee"},
+    {"name": "rng_jesus", "color": "#ffd6a8"},
+    {"name": "bot_destroyer", "color": "#ff5cb0"}
+  ],
+  "pre_stream": [
+    "anyone here yet?",
+    "first!!",
+    "when is stream starting",
+    "im so hyped for today's rips",
+    "i got paid today im buying SO many packs",
+    "praying for a manga rare today 🙏",
+    "set a reminder for this stream",
+    "been waiting all week for this",
+    "is the stream up yet or is my wifi broken",
+    "cmon go live already",
+    "got my snacks ready",
+    "let's gooo new pack day",
+    "i need that lost sock card so bad",
+    "hope i get my order pulled today",
+    "brb getting comfy",
+    "just got off work, perfect timing",
+    "my collection is so close to complete",
+    "the algorithm brought me here",
+    "is this the rip and ship guy?? finally found the stream",
+    "how big is the order queue gonna be today",
+    "bet on tumblord pulls today",
+    "i'll tip if you pull my chase",
+    "anyone else get that error message earlier",
+    "discord said stream starts soon"
+  ],
+  "idle": [
+    "anyone else here for the laundry lore",
+    "first time watching this stream, what's the gimmick",
+    "the lost sock is real, change my mind",
+    "my mom threw out my sock ronin in '09 i still cry",
+    "PogChamp",
+    "how many viewers we at chat",
+    "do you ship internationally???",
+    "i got the empress last week. life changing",
+    "somebody clip this",
+    "chat is this guy legit",
+    "kappa",
+    "i love when you do the rip thing it's so satisfying",
+    "wash enjoyers rise up",
+    "the OST in this stream goes hard",
+    "drop the discord link",
+    "is this asmr",
+    "how often do you stream",
+    "lol the basket bearer cracks me up",
+    "tumblord supremacy",
+    "what time is it for you",
+    "got my pack today, 10/10 packing job btw",
+    "this is better than netflix",
+    "guess the chase before reveal??",
+    "sus"
+  ],
+  "reactions": {
+    "pack_open": [
+      "RIP IT 🔥",
+      "let's gooooo",
+      "what we gonna pull what we gonna pull",
+      "i can feel the manga rare",
+      "the energy in here is INSANE",
+      "PogChamp PogChamp PogChamp",
+      "rng jesus take the wheel"
+    ],
+    "rare": [
+      "ooh nice rare",
+      "hey not bad!",
+      "stonks 📈",
+      "respectable pull",
+      "the basics. love to see it."
+    ],
+    "fullart": [
+      "FULL ART LET'S GOOOOO",
+      "OH MY GOD",
+      "POGGERS",
+      "THATS A BANGER",
+      "the chase! the chase!",
+      "screenshot this moment",
+      "🎉🎉🎉"
+    ],
+    "manga": [
+      "MANGA RARE!!!! MANGA RARE!!!!",
+      "NO WAY NO WAY NO WAY",
+      "I'M LITERALLY SHAKING",
+      "STREAM HIGHLIGHT OF THE YEAR",
+      "POGGGGGGGGGGG",
+      "CHAT WE WITNESSED HISTORY",
+      "GET THIS MAN A TOPLOADER NOW",
+      "🚨🚨🚨 MANGA RARE ALERT 🚨🚨🚨",
+      "im screaming"
+    ],
+    "sleeve": [
+      "sleeve that bad boy",
+      "yes protect it",
+      "good call",
+      "nice technique"
+    ],
+    "toploader": [
+      "TOPLOAD IT",
+      "yes please",
+      "that's the move",
+      "professional behavior"
+    ],
+    "ship_perfect": [
+      "5 star service incoming",
+      "this is the rip and ship king",
+      "raid him later",
+      "follow this guy NOW",
+      "subscribed"
+    ],
+    "ship_bad": [
+      "bro... the rares...",
+      "that customer is gonna be mad",
+      "oof",
+      "couldn't be me",
+      "RIP customer satisfaction"
+    ],
+    "ship_cardinal": [
+      "BRO YOU DIDN'T PROTECT THE CHASE???",
+      "I AM CALLING THE FBI",
+      "UNFOLLOWING IMMEDIATELY",
+      "THE CARDS ARE CRYING",
+      "this is a war crime",
+      "report this stream",
+      "i hate it here"
+    ],
+    "big_earn": [
+      "MONEY PRINTER GOES BRRRR",
+      "stonks",
+      "tax man enters chat",
+      "💰💰💰"
+    ]
+  },
+  "reviews": {
+    "5": [
+      "literal perfection. every card pristine. 11/10 will order again 🙏",
+      "MINT condition baby. this seller knows what's up. instant fav 🔥",
+      "the way they sleeved my chase pull made me cry. real ones know.",
+      "no notes. absolute pro. instabought another pack."
+    ],
+    "4": [
+      "great rip overall, one tiny slip but cards arrived safe. solid.",
+      "really good service, minor protection oversight but nothing crazy.",
+      "good seller, would order again. one card couldve used more love."
+    ],
+    "3": [
+      "it's fine i guess. couple cards i wish were protected better.",
+      "mid. got my cards, some of them squished though. eh.",
+      "average rip. not bad, not great. middle of the road."
+    ],
+    "2": [
+      "bro the rares were just LOOSE in the envelope?? c'mon.",
+      "kinda disappointed. you knew which ones needed sleeves.",
+      "not great. some real damage potential here. do better."
+    ],
+    "1": [
+      "MY MANGA RARE WAS NAKED IN THE ENVELOPE. UNFOLLOWED. UNSUBSCRIBED. I AM HOLDING A GRUDGE.",
+      "I WAITED 3 WEEKS FOR THIS. NO TOPLOADER ON THE CHASE. RUINED.",
+      "absolute scam. the chase pull arrived BENT. you owe me my childhood back.",
+      "im posting about this. wow. just wow."
+    ]
+  },
+  "customer_first_names": ["Tyler","Mika","Jordan","Sam","Riley","Devon","Casey","Avery","Quinn","Drew","Sage","River","Kai","Jules","Pax","Nova","Theo","Indie","Wren","Ash"],
+  "customer_last_names": ["Reyes","Park","Nguyen","Kim","Singh","Cohen","Okafor","Morales","Tanaka","Patel","Lopez","Walker","Chen","Schmidt","Romero","Hassan","Bauer","Iverson","Ortega","Lin"],
+  "customer_handles": ["cardgremlin","sleeveking","tcgnoob","holohunter","packsmasher","rippergirl","chasewizard","foilfiend","bulkboy","mintmage","dropdaddy","pullkween","toploader_tom","cardboard.cthulhu","wash_enjoyer"]
+}

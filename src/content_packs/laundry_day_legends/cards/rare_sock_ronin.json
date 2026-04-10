@@ -1,0 +1,11 @@
+{
+  "id": "rare_sock_ronin",
+  "name": "Sock Ronin",
+  "card_type": "UNIT",
+  "rarity": "rare",
+  "atk": 850,
+  "def": 600,
+  "value": 15,
+  "flavor_text": "His pair was lost in The Great Spin Cycle.",
+  "art_path": "res://assets/art/cards/laundry_day_legends/rare_sock_ronin.png"
+}

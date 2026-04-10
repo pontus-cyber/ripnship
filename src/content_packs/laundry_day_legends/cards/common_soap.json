@@ -1,0 +1,11 @@
+{
+  "id": "common_soap",
+  "name": "Soap Sprite",
+  "card_type": "SPELL",
+  "rarity": "common",
+  "atk": 100,
+  "def": 100,
+  "value": 1,
+  "flavor_text": "A bubbly apprentice mage.",
+  "art_path": "res://assets/art/cards/laundry_day_legends/common_soap.png"
+}

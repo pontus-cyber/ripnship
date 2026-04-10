@@ -1,0 +1,11 @@
+{
+  "id": "rare_dryer_sheet",
+  "name": "Dryer Sheet Spirit",
+  "card_type": "SPELL",
+  "rarity": "rare",
+  "atk": 500,
+  "def": 900,
+  "value": 25,
+  "flavor_text": "They say she smells like memory.",
+  "art_path": "res://assets/art/cards/laundry_day_legends/rare_dryer_sheet.png"
+}

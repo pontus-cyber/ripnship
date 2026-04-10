@@ -1,0 +1,11 @@
+{
+  "id": "fullart_tumblord",
+  "name": "Tumblord, Spin Tyrant",
+  "card_type": "BOSS",
+  "rarity": "fullart",
+  "atk": 2400,
+  "def": 2200,
+  "value": 95,
+  "flavor_text": "None survive a full cycle.",
+  "art_path": "res://assets/art/cards/laundry_day_legends/fullart_tumblord.png"
+}

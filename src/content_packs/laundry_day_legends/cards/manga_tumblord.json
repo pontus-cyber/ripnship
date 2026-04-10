@@ -1,0 +1,11 @@
+{
+  "id": "manga_tumblord",
+  "name": "Tumblord Final Form",
+  "card_type": "FINALE",
+  "rarity": "manga",
+  "atk": 3500,
+  "def": 3000,
+  "value": 450,
+  "flavor_text": "The reading: \"WASH.\" The meaning: \"END.\"",
+  "art_path": "res://assets/art/cards/laundry_day_legends/manga_tumblord.png"
+}

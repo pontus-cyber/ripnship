@@ -1,0 +1,11 @@
+{
+  "id": "common_basket",
+  "name": "Basket Bearer",
+  "card_type": "SUPPORT",
+  "rarity": "common",
+  "atk": 100,
+  "def": 300,
+  "value": 3,
+  "flavor_text": "Carries a thousand t-shirts.",
+  "art_path": "res://assets/art/cards/laundry_day_legends/common_basket.png"
+}

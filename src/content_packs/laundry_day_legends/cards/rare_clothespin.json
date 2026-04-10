@@ -1,0 +1,11 @@
+{
+  "id": "rare_clothespin",
+  "name": "Clothespin Sentinel",
+  "card_type": "UNIT",
+  "rarity": "rare",
+  "atk": 750,
+  "def": 750,
+  "value": 10,
+  "flavor_text": "His grip has never failed.",
+  "art_path": "res://assets/art/cards/laundry_day_legends/rare_clothespin.png"
+}

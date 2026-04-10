@@ -1,0 +1,11 @@
+{
+  "id": "fullart_empress",
+  "name": "Empress of Soft Touch",
+  "card_type": "DEITY",
+  "rarity": "fullart",
+  "atk": 2100,
+  "def": 2500,
+  "value": 75,
+  "flavor_text": "She wears a thousand fabrics.",
+  "art_path": "res://assets/art/cards/laundry_day_legends/fullart_empress.png"
+}

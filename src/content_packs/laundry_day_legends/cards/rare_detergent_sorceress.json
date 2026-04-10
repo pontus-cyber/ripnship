@@ -1,0 +1,11 @@
+{
+  "id": "rare_detergent_sorceress",
+  "name": "Detergent Sorceress",
+  "card_type": "SPELL",
+  "rarity": "rare",
+  "atk": 700,
+  "def": 850,
+  "value": 18,
+  "flavor_text": "Channels the art of Stainbreaking.",
+  "art_path": "res://assets/art/cards/laundry_day_legends/rare_detergent_sorceress.png"
+}

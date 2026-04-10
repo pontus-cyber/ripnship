@@ -1,0 +1,11 @@
+{
+  "id": "common_sock",
+  "name": "Rookie Sock",
+  "card_type": "UNIT",
+  "rarity": "common",
+  "atk": 200,
+  "def": 150,
+  "value": 1,
+  "flavor_text": "Even alone, I shall not be paired with shame.",
+  "art_path": "res://assets/art/cards/laundry_day_legends/common_sock.png"
+}

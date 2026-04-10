@@ -1,0 +1,11 @@
+{
+  "id": "manga_sock_ronin",
+  "name": "Sock Ronin: First Strike",
+  "card_type": "DUEL",
+  "rarity": "manga",
+  "atk": 1900,
+  "def": 1400,
+  "value": 280,
+  "flavor_text": "\"My footstep was uneven.\"",
+  "art_path": "res://assets/art/cards/laundry_day_legends/manga_sock_ronin.png"
+}

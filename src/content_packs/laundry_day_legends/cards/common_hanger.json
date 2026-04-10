@@ -1,0 +1,11 @@
+{
+  "id": "common_hanger",
+  "name": "Hanger Squire",
+  "card_type": "UNIT",
+  "rarity": "common",
+  "atk": 150,
+  "def": 200,
+  "value": 2,
+  "flavor_text": "Sworn to protect the closet kingdom.",
+  "art_path": "res://assets/art/cards/laundry_day_legends/common_hanger.png"
+}

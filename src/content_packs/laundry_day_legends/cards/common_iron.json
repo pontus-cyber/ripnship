@@ -1,0 +1,11 @@
+{
+  "id": "common_iron",
+  "name": "Steam Iron Cadet",
+  "card_type": "UNIT",
+  "rarity": "common",
+  "atk": 300,
+  "def": 100,
+  "value": 2,
+  "flavor_text": "Hot-headed in every sense.",
+  "art_path": "res://assets/art/cards/laundry_day_legends/common_iron.png"
+}

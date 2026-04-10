@@ -1,0 +1,11 @@
+{
+  "id": "fullart_kettle",
+  "name": "Kettle, Steam Spirit",
+  "card_type": "SPIRIT",
+  "rarity": "fullart",
+  "atk": 1800,
+  "def": 1900,
+  "value": 60,
+  "flavor_text": "The first whistle is a hymn.",
+  "art_path": "res://assets/art/cards/laundry_day_legends/fullart_kettle.png"
+}

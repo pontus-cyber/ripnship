@@ -1,0 +1,36 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; but it can also be manually edited with care.
+
+[application]
+
+config/name="Rip & Ship"
+config/description="Cozy TCG rip-and-ship streamer sim"
+run/main_scene="res://screens/main_menu/main_menu.tscn"
+config/features=PackedStringArray("4.6")
+config/icon="res://icon.svg"
+
+[autoload]
+
+ThemeManager="*res://autoloads/theme_manager.gd"
+EventBus="*res://autoloads/event_bus.gd"
+ContentPackLoader="*res://autoloads/content_pack_loader.gd"
+CardDatabase="*res://autoloads/card_database.gd"
+SaveManager="*res://autoloads/save_manager.gd"
+Economy="*res://autoloads/economy.gd"
+Inventory="*res://autoloads/inventory.gd"
+Binder="*res://autoloads/binder.gd"
+PerksManager="*res://autoloads/perks_manager.gd"
+GameStateManager="*res://autoloads/game_state_manager.gd"
+
+[display]
+
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/size/mode=2
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"

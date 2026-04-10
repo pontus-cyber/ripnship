@@ -1,0 +1,53 @@
+{
+  "id": "laundry_day_legends",
+  "name": "Laundry Day Legends",
+  "version": "1.0",
+  "description": "Anime warriors of the laundry room.",
+  "card_count": 16,
+  "rarity_distribution": {
+    "common": 5,
+    "rare": 5,
+    "fullart": 4,
+    "manga": 2
+  },
+  "pack_config": {
+    "cards_per_pack": 5,
+    "common_slots": 4,
+    "hit_probabilities": {
+      "rare": 0.70,
+      "fullart": 0.25,
+      "manga": 0.05
+    }
+  },
+  "economy": {
+    "pack_cost": 8,
+    "personal_pack_cost": 15,
+    "sleeve_cost": 0.20,
+    "toploader_cost": 0.70,
+    "pack_price_to_customer": 15
+  },
+  "starter_kit": {
+    "packs": 5,
+    "sleeves": 20,
+    "toploaders": 5,
+    "wallet": 50
+  },
+  "cards": [
+    "common_sock",
+    "common_soap",
+    "common_hanger",
+    "common_iron",
+    "common_basket",
+    "rare_sock_ronin",
+    "rare_detergent_sorceress",
+    "rare_lint_trap",
+    "rare_clothespin",
+    "rare_dryer_sheet",
+    "fullart_tumblord",
+    "fullart_lost_sock",
+    "fullart_kettle",
+    "fullart_empress",
+    "manga_sock_ronin",
+    "manga_tumblord"
+  ]
+}
